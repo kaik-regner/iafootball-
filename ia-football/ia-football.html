@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA FOOTBALL - Inteligência Artificial para Futebol em Tempo Real</title>
+    <meta name="description" content="Análise avançada de jogos em tempo real. Ganhe vantagem no mercado com o sistema FPA: Força, Probabilidade e Alerta.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1178296314170575');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1178296314170575&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <!-- Utmify Pixel Code -->
+    <script> 
+    window.pixelId = "692cd7f5a578e2dd573d526b"; var a = 
+    document.createElement("script"); a.setAttribute("async", ""); 
+    a.setAttribute("defer", ""); a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js"); document.head.appendChild(a);
+    </script>
+
+    <!-- Utmify UTM Script -->
+    <script
+    src="https://cdn.utmify.com.br/scripts/utms/latest.js"
+    data-utmify-prevent-xcod-sck
+    data-utmify-prevent-subids
+    async
+    defer
+    ></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <svg viewBox="0 0 500 120" xmlns="http://www.w3.org/2000/svg" style="height: 35px; width: auto;">
+                    <circle cx="50" cy="60" r="40" stroke="#00ff88" stroke-width="8" fill="none" />
+                    <text x="50" y="75" font-family="Outfit, sans-serif" font-weight="900" font-size="40" fill="#00ff88" text-anchor="middle">IA</text>
+                    <text x="110" y="75" font-family="Outfit, sans-serif" font-weight="900" font-size="45" fill="#00ff88">FOOTBALL</text>
+                </svg>
+            </div>
+            <nav class="nav">
+                <a href="#demo">Tecnologia</a>
+                <a href="#mecanismo">O Diferencial</a>
+                <a href="#planos">Planos</a>
+            </nav>
+            <a href="#planos" class="cta-header">ACESSAR AGORA</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="bg-overlay"></div>
+            <!-- Multipliers Container -->
+            <div class="multipliers-container">
+                <div class="multiplier m-1">2.54x</div>
+                <div class="multiplier m-2">5.10x</div>
+                <div class="multiplier m-3">10.0x</div>
+                <div class="multiplier m-4">1.89x</div>
+                <div class="multiplier m-5">3.45x</div>
+                <div class="multiplier m-6">15.2x</div>
+            </div>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="badge-new">TECNOLOGIA VAR ESTADUNIDENSE</div>
+                    <h1>Pare de dar dinheiro para a banca. <span>Se você aposta com o coração, você já começou perdendo.</span></h1>
+                    <p class="subtitle">A mesma rede neural que analisa impedimentos e penaltis agora analisa padrões profissionais para você lucrar. Antecipe o resultado antes mesmo do apito inicial.</p>
+                    
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <span class="value" id="stat-precision">0%</span>
+                            <span class="label">Precisão VAR</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="value" id="stat-users">0</span>
+                            <span class="label">Usuários Ativos</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#experiencia" class="btn btn-primary pulse">TESTAR TECNOLOGIA AGORA <i data-lucide="zap"></i></a>
+                        <p class="trust-badge"><i data-lucide="shield-check"></i> Garantia de 7 dias — Padrão FIFA</p>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="ball-container">
+                        <!-- Inline SVG Logo centered below copy -->
+                        <svg class="floating-ball logo-svg" viewBox="0 0 500 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <filter id="glow">
+                                    <feGaussianBlur stdDeviation="5" result="blur" />
+                                    <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                                </filter>
+                            </defs>
+                            <circle cx="80" cy="100" r="60" stroke="#00ff88" stroke-width="8" fill="none" filter="url(#glow)" />
+                            <text x="80" y="115" font-family="Outfit, sans-serif" font-weight="900" font-size="50" fill="#00ff88" text-anchor="middle" filter="url(#glow)">IA</text>
+                            <text x="160" y="115" font-family="Outfit, sans-serif" font-weight="900" font-size="60" fill="#00ff88" filter="url(#glow)">FOOTBALL</text>
+                        </svg>
+                        <div class="hud-layer">
+                            <div class="hud-item item-1"><span>PROBABILITY</span> 94.2%</div>
+                            <div class="hud-item item-2"><span>LIVE FEED</span> SCANNING...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pain Section -->
+        <section id="dor" class="pain-section">
+            <div class="container">
+                <div class="section-header center">
+                    <h2 class="reveal">Por que você ainda <span>perde</span> dinheiro?</h2>
+                    <p>O mercado de futebol não perdoa quem decide pela emoção.</p>
+                </div>
+                <div class="pain-grid">
+                    <div class="pain-item card-negative reveal">
+                        <i data-lucide="trending-down"></i>
+                        <h3>Falta de Clareza</h3>
+                        <p>Você olha o jogo mas não vê os padrões ocultos que definem o resultado.</p>
+                    </div>
+                    <div class="pain-item card-negative reveal">
+                        <i data-lucide="users"></i>
+                        <h3>Dependência de Grupos</h3>
+                        <p>Ficar esperando dicas de estranhos enquanto a oportunidade passa na sua frente.</p>
+                    </div>
+                    <div class="pain-item card-negative reveal">
+                        <i data-lucide="heart"></i>
+                        <h3>Apostas Emocionais</h3>
+                        <p>Deixar o coração falar mais alto que os dados no momento de decisão.</p>
+                    </div>
+                </div>
+                <div class="pain-solution reveal">
+                    <div class="solution-card">
+                        <div class="vs">VS</div>
+                        <div class="solution-content">
+                            <h3>A Solução IA Football</h3>
+                            <p>Transformamos incerteza em <strong>ciência exata</strong> com nosso processador neuronal.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive App Experience Mockup -->
+                <div id="experiencia" class="app-experience-container reveal">
+                    <p class="mockup-disclaimer">ESTA É APENAS UMA SIMULAÇÃO BÁSICA DE COMO FUNCIONA DENTRO DO APLICATIVO.</p>
+                    <div class="app-mockup-wrapper">
+                        <div class="mockup-header">
+                            <div class="header-dots"><span></span><span></span><span></span></div>
+                            <div class="app-title">IA FOOTBALL v2.0</div>
+                        </div>
+                        <div class="mockup-screen" id="app-screen">
+                            <!-- Step 1: Onboarding/Login -->
+                            <div class="app-step active" id="step-login">
+                                <div class="step-content">
+                                    <div class="app-logo-mini"><span>IA</span> FOOTBALL</div>
+                                    <div class="input-group">
+                                        <input type="text" id="app-user-input" placeholder="Digite seu Nome ou Usuário">
+                                        <input type="password" placeholder="••••••••">
+                                    </div>
+                                    <button class="btn btn-primary btn-full" onclick="handleLogin()">ENTRAR NA DASHBOARD</button>
+                                    <p class="small-text">Teste de Demonstração Gratuidade Temporária</p>
+                                </div>
+                            </div>
+
+                            <!-- Step 2: Dashboard -->
+                            <div class="app-step" id="step-dashboard">
+                                <div class="user-header">
+                                    <div class="user-info-app">
+                                        <div class="user-avatar-mini"><i data-lucide="user"></i></div>
+                                        <div>
+                                            <div class="user-name-app dynamic-user-name">Convidado_Demo</div>
+                                            <div class="user-plan-badge">SEM PLANO ATIVO</div>
+                                        </div>
+                                    </div>
+                                    <div class="header-status">AO VIVO</div>
+                                </div>
+                                <div class="step-header">DASHBOARD <span>ANALÍRICA</span></div>
+                                <p class="app-instruction">Escolha a partida e clique em ANALISAR PARTIDA abaixo.</p>
+                                <div class="match-list">
+                                    <div class="match-card" onclick="selectMatch(this, 'Real Madrid vs Man City')">
+                                        <div class="teams">Real Madrid <span>vs</span> Man City</div>
+                                        <div class="league">CHAMPIONS LEAGUE</div>
+                                    </div>
+                                    <div class="match-card" onclick="selectMatch(this, 'Flamengo vs Palmeiras')">
+                                        <div class="teams">Flamengo <span>vs</span> Palmeiras</div>
+                                        <div class="league">BRASILEIRÃO SÉRIE A</div>
+                                    </div>
+                                    <div class="match-card" onclick="selectMatch(this, 'Liverpool vs Arsenal')">
+                                        <div class="teams">Liverpool <span>vs</span> Arsenal</div>
+                                        <div class="league">PREMIER LEAGUE</div>
+                                    </div>
+                                </div>
+                                <button class="btn btn-primary btn-full disabled" id="btn-analyze" onclick="startAnalysis()">ANALISAR PARTIDA</button>
+                            </div>
+
+                            <!-- Step 3: Analysis Loading -->
+                            <div class="app-step" id="step-loading">
+                                <div class="loading-content">
+                                    <div class="scan-circle">
+                                        <div class="scan-line"></div>
+                                        <div class="scan-numbers" id="scan-count">0</div>
+                                    </div>
+                                    <h3>Processando 1M+ Dados</h3>
+                                    <p>Analisando probabilidades VAR Estadunidenses...</p>
+                                </div>
+                            </div>
+
+                            <!-- Step 4: Result -->
+                            <div class="app-step" id="step-result">
+                                <div class="user-profile-bar">
+                                    <span class="dynamic-user-name">Convidado_Demo</span>
+                                    <span class="plan-alert">DESBLOQUEIE O PRO</span>
+                                </div>
+                                <div class="result-header">
+                                    <span id="selected-match-name">Real Madrid vs Man City</span>
+                                    <button class="back-link" onclick="nextStep('dashboard')">OUTRA PARTIDA</button>
+                                </div>
+                                <div class="result-results">
+                                    <div class="result-main">
+                                        <div class="result-item">
+                                            <span class="label">Ambas Marcam</span>
+                                            <span class="value green">88% (SIM)</span>
+                                        </div>
+                                        <div class="result-item">
+                                            <span class="label">Vencedor Provável</span>
+                                            <span class="value hero-value" id="app-winner-name">Flamengo (54%)</span>
+                                        </div>
+                                    </div>
+                                    <div class="result-grid">
+                                        <div class="grid-box">
+                                            <span class="label">Cartão Amarelo</span>
+                                            <span class="value" id="app-yellow-prob">92% (CHANCE)</span>
+                                        </div>
+                                        <div class="grid-box">
+                                            <span class="label">Cartão Vermelho</span>
+                                            <span class="value" id="app-red-prob">14% (RISCO)</span>
+                                        </div>
+                                        <div class="grid-box">
+                                            <span class="label">Sequência Favorável</span>
+                                            <span class="value" id="app-fav-value">F-F-E-D</span>
+                                        </div>
+                                        <div class="grid-box">
+                                            <span class="label">Escanteios +8.5</span>
+                                            <span class="value" id="app-corners-prob">79% (MUITO ALTA)</span>
+                                        </div>
+                                        <div class="grid-box">
+                                            <span class="label">Mais de 1.5 Gols</span>
+                                            <span class="value" id="app-over-prob">94%</span>
+                                        </div>
+                                        <div class="grid-box">
+                                            <span class="label">Gols no 1º Tempo</span>
+                                            <span class="value" id="app-ht-prob">68%</span>
+                                        </div>
+                                        <div class="grid-box">
+                                            <span class="label">Chutes no Gol</span>
+                                            <span class="value" id="app-shots-goal">5.8 (MÉDIA)</span>
+                                        </div>
+                                        <div class="grid-box">
+                                            <span class="label">Ritmo de Ataque</span>
+                                            <span class="value" id="app-attack-trend">MUITO ALTO (+12%)</span>
+                                        </div>
+                                        <div class="grid-box">
+                                            <span class="label">Faltas Cometidas</span>
+                                            <span class="value" id="app-fouls">11.4 (POR JOGO)</span>
+                                        </div>
+                                        <div class="grid-box">
+                                            <span class="label">Situação Jogadores</span>
+                                            <span class="value" id="app-absences">TIME COMPLETO</span>
+                                        </div>
+                                        <div class="grid-box">
+                                            <span class="label">Invicto na Defesa</span>
+                                            <span class="value" id="app-defense">3 JOGOS SEGUIDOS</span>
+                                        </div>
+                                    </div>
+                                    <div class="upsell-locked">
+                                        <div class="blur-content">
+                                            <p>📡 Transmissão 0ms de Delay Online...</p>
+                                            <p>💡 Padrão de Minutos Sugeridos: 10' - 25'...</p>
+                                        </div>
+                                        <div class="upsell-overlay">
+                                            <i data-lucide="lock"></i>
+                                            <p><strong>ANÁLISE PREMIUM DETECTADA.</strong><br>Adquira o Plano PRO para desbloquear a análise completa em tempo real, sem delay e com dados profundos da IA.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Unique Mechanism FPA -->
+        <section id="mecanismo" class="fpa-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="reveal">Por que a IA FOOTBALL é <span>superior?</span></h2>
+                    <p>Enquanto outras IAs fazem apenas cálculos básicos, nós processamos a verdade do jogo.</p>
+                </div>
+                <div class="fpa-grid">
+                    <div class="fpa-card reveal" data-delay="1">
+                        <div class="fpa-icon green"><i data-lucide="activity"></i></div>
+                        <h3>FORÇA</h3>
+                        <p>Análise de dominância territorial e pressão ofensiva em tempo real. Saiba quem está realmente perto do gol.</p>
+                        <div class="fpa-stat">SCANNING... <span>HIGH</span></div>
+                    </div>
+                    <div class="fpa-card reveal" data-delay="2">
+                        <div class="fpa-icon blue"><i data-lucide="target"></i></div>
+                        <h3>PROBABILIDADE</h3>
+                        <p>Algoritmos preditivos que calculam a chance de eventos (gols, cantos, cartões) baseados em 10 anos de histórico.</p>
+                        <div class="fpa-stat">CALCULATING... <span>85%</span></div>
+                    </div>
+                    <div class="fpa-card reveal" data-delay="3">
+                        <div class="fpa-icon purple"><i data-lucide="bell"></i></div>
+                        <h3>ALERTA</h3>
+                        <p>Notificações instantâneas quando o sistema encontra uma discrepância de valor no mercado ao vivo.</p>
+                        <div class="fpa-stat">READY... <span>PENDING</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- World Cup Opportunity Section -->
+        <section id="copa" class="wc-opportunity reveal">
+            <div class="container tiny-container">
+                <div class="wc-header">
+                    <span class="badge-wc">OPORTUNIDADE HISTÓRICA</span>
+                    <h2>A MAIOR JANELA DE LUCRO DO FUTEBOL MUNDIAL</h2>
+                    <p class="wc-intro">A Copa do Mundo de 2026 será o período com maior volume de capital e jogos simultâneos da história. Quem opera com dados, domina o mercado.</p>
+                </div>
+
+                <div class="wc-copy-block">
+                    <div class="wc-highlight-box">
+                        <h3>VOLUME MASSIVO DE DADOS</h3>
+                        <ul class="wc-list">
+                            <li><i data-lucide="check"></i> 104 Partidas em 39 dias de torneio</li>
+                            <li><i data-lucide="check"></i> Até 6 Confrontos acontecendo no mesmo dia</li>
+                            <li><i data-lucide="check"></i> Bilhões de reais injetados no mercado ao vivo</li>
+                        </ul>
+                        <p class="wc-warning">Informação demais para uma análise humana comum.</p>
+                    </div>
+
+                    <div class="wc-truth-section">
+                        <h3>A DIFERENÇA ENTRE SORTE E CIÊNCIA</h3>
+                        <p>O mercado se divide em dois perfis durante o torneio:</p>
+                        
+                        <div class="wc-grid">
+                            <div class="wc-card card-loser">
+                                <div class="card-tag">LADO A</div>
+                                <h4>O TORCEDOR (EMOÇÃO)</h4>
+                                <ul>
+                                    <li>Aposta por intuição ou paixão</li>
+                                    <li>Se perde no volume de jogos</li>
+                                    <li>Resultado: Perda acelerada de capital</li>
+                                </ul>
+                            </div>
+                            <div class="wc-card card-winner">
+                                <div class="card-tag">LADO B</div>
+                                <h4>O ANALISTA (IA FOOTBALL)</h4>
+                                <ul>
+                                    <li>Decisões baseadas em estatísticas</li>
+                                    <li>Filtra oportunidades em tempo real</li>
+                                    <li>Resultado: Consistência e Lucratividade</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="wc-math-section">
+                        <h3>A MATEMÁTICA DO INVESTIMENTO</h3>
+                        <div class="math-question">
+                            Investir na ferramenta custa menos do que uma única entrada errada baseada em 'achismo'.
+                        </div>
+                        <p class="value-pitch">Tenha o poder de analisar 100% das oportunidades da Copa com precisão VAR e inteligência estatunidense.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Demonstration -->
+        <section id="demo" class="demo-section">
+            <div class="container">
+                <div class="demo-container reveal">
+                    <div class="demo-info">
+                        <h2>Sinta o Poder da <span>Tecnologia na Palma</span> da Mão</h2>
+                        <p>Você não está apenas olhando dados. Você está enxergando a <strong>verdade oculta</strong> do jogo que a banca não quer que você veja.</p>
+                        <ul class="features-list">
+                            <li><i data-lucide="check-circle"></i> Dados ao Vivo com 0ms de Atraso (Sem Delay)</li>
+                            <li><i data-lucide="check-circle"></i> Mapas de Calor Inteligentes em Tempo Real</li>
+                            <li><i data-lucide="check-circle"></i> Alertas de Oportunidades via Telegram e App</li>
+                            <li><i data-lucide="check-circle"></i> Algoritmo Alpha de Dominância Territorial</li>
+                            <li><i data-lucide="check-circle"></i> Relatórios de Discrepância de Valor Profissional</li>
+                            <li><i data-lucide="check-circle"></i> Segurança Total: O Fim do "Chute" e da Emoção</li>
+                            <li><i data-lucide="check-circle"></i> Vantagem Comparativa Padrão VAR Estadunidense</li>
+                        </ul>
+                    </div>
+                    <div class="demo-mockup">
+                        <img src="demo-mockup.png" alt="Platform UI HUD">
+                        <div class="mockup-glare"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Proof -->
+        <section id="prova" class="proof-section">
+            <div class="container">
+                <div class="section-header center">
+                    <h2>Resultados da <span>Comunidade</span></h2>
+                </div>
+                <div class="proof-scroll-wrapper">
+                    <button class="scroll-btn prev" onclick="scrollProof(-1)"><i data-lucide="chevron-left"></i></button>
+                    <button class="scroll-btn next" onclick="scrollProof(1)"><i data-lucide="chevron-right"></i></button>
+                    
+                    <div class="proof-scroll-container" id="proofSnapContainer">
+                        <div class="proof-card-float snap-item">
+                            <img src="result-1.jpg" alt="Resultado Usuário 1">
+                            <div class="proof-tag">PEDRÃO ELITE</div>
+                        </div>
+                        <div class="proof-card-float snap-item">
+                            <img src="result-2.jpg" alt="Resultado Usuário 2">
+                            <div class="proof-tag">MARCOS_B</div>
+                        </div>
+                        <div class="proof-card-float snap-item">
+                            <img src="result-3.jpg" alt="Resultado Usuário 3">
+                            <div class="proof-tag">MARIO PRO</div>
+                        </div>
+                        <div class="proof-card-float snap-item">
+                            <img src="result-4.jpg" alt="Resultado Usuário 4">
+                            <div class="proof-tag">KAIK MKT</div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="community-subtitle">Arraste para o lado para ver mais resultados.</p>
+
+                <p class="community-subtitle">Milhares de usuários já operam com a vantagem da IA FOOTBALL.</p>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="planos" class="pricing-section">
+            <div class="container">
+                <!-- Urgency Banner -->
+                <div class="pricing-urgency-header reveal">
+                    <div class="expire-banner">
+                        <span>PREÇOS DA COPA EXPIRAM EM:</span>
+                        <div class="timer" id="global-timer">00:00</div>
+                    </div>
+                    <div class="vagas-bar">
+                        <span class="vagas-item"><i data-lucide="users"></i> 16 vagas</span>
+                        <span class="vagas-divider">|</span>
+                        <span class="vagas-item"><i data-lucide="eye"></i> 81 online</span>
+                    </div>
+                    <h2>Escolha seu plano e <span>lucre</span></h2>
+                    <div class="copa-badge-global">COPA 2026 EM TODOS OS PLANOS</div>
+                </div>
+
+                <div class="pricing-grid-new">
+                    <!-- PRO Card -->
+                    <div class="price-card-v2 reveal">
+                        <div class="card-header-v2">
+                            <i class="icon-burn">🔥</i>
+                            <h3>Pro</h3>
+                            <p>Mais Análises e Ligas</p>
+                        </div>
+                        <div class="price-v2">
+                            <div class="old-price">R$ 137,00 <span class="badge-price">COPA</span></div>
+                            <div class="new-price">R$ <span>89,90</span></div>
+                            <div class="payment-method">Pagamento único</div>
+                        </div>
+                        <ul class="features-v2">
+                            <li><i data-lucide="check"></i> Acesso Vitalício – Pague 1x, use para sempre</li>
+                            <li><i data-lucide="check"></i> 10 análises diárias com IA avançada</li>
+                            <li><i data-lucide="check"></i> Acesso a TODAS as ligas principais</li>
+                            <li><i data-lucide="check"></i> Estatísticas em tempo real</li>
+                            <li><i data-lucide="check"></i> Alertas Instantâneos via Telegram</li>
+                        </ul>
+                        <a href="javascript:void(0)" class="btn-v2 btn-green" onclick="openUpsell()">GARANTIR OFERTA</a>
+                        <div class="card-footer-v2"><i data-lucide="shield"></i> Garantia 7 dias — Risco zero</div>
+                    </div>
+
+                    <!-- ELITE Card -->
+                    <div class="price-card-v2 featured-v2 reveal">
+                        <div class="popular-tag-v2">Mais Comprado</div>
+                        <div class="card-header-v2">
+                            <i class="icon-trophy">🏆</i>
+                            <h3>Elite</h3>
+                            <p>Acesso Completo</p>
+                        </div>
+                        <div class="price-v2">
+                            <div class="old-price">R$ 297,00 <span class="badge-price">COPA</span></div>
+                            <div class="new-price">R$ <span>127,00</span></div>
+                            <div class="payment-method">Pagamento único</div>
+                        </div>
+                        <ul class="features-v2">
+                            <li><i data-lucide="check"></i> Acesso vitalício – Pague 1x, use para sempre</li>
+                            <li><i data-lucide="check"></i> Todos os recursos do Pro</li>
+                            <li><i data-lucide="check"></i> Análises ILIMITADAS com IA</li>
+                            <li><i data-lucide="check"></i> Cobertura MUNDIAL completa</li>
+                            <li><i data-lucide="check"></i> Suporte VIP prioritário 24/7</li>
+                        </ul>
+                        <a href="https://www.zuckpay.com.br/checkout/ia-football-plano-elite" class="btn-v2 btn-cyan">GARANTIR OFERTA</a>
+                        <div class="card-footer-v2"><i data-lucide="shield"></i> Garantia 7 dias — Risco zero</div>
+                    </div>
+                </div>
+
+                <!-- Guarantee & Stats Box -->
+                <div class="guarantee-box-large reveal">
+                    <div class="guarantee-header-v2">
+                        <h3>GARANTIA 7 DIAS</h3>
+                        <p>Não gostou? Devolvemos 100% do dinheiro</p>
+                    </div>
+                    <div class="guarantee-stats-v2">
+                        <div class="g-stat">
+                            <strong>112.484</strong>
+                            <span>lucrando</span>
+                        </div>
+                        <div class="g-stat">
+                            <strong>4.9/5</strong>
+                            <span>Avaliações</span>
+                        </div>
+                        <div class="g-stat">
+                            <strong>94%</strong>
+                            <span>Assertiva</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section">
+            <div class="container tiny-container">
+                <div class="section-header center">
+                    <h2 class="reveal">Perguntas <span>Frequentes</span></h2>
+                    <p>Tire suas dúvidas sobre a IA FOOTBALL e descubra como transformar suas apostas.</p>
+                </div>
+                <div class="faq-accordion reveal">
+                    <div class="faq-item">
+                        <div class="faq-question">Como funciona a IA FOOTBALL? <i data-lucide="chevron-down"></i></div>
+                        <div class="faq-answer">Utilizamos redes neurais avançadas para processar dados históricos e em tempo real, identificando padrões que o olho humano não consegue captar.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Qual a taxa de acerto das análises? <i data-lucide="chevron-down"></i></div>
+                        <div class="faq-answer">Nossa taxa média de assertividade nos últimos 12 meses é de 94.7%, variando conforme o mercado e a liquidez das ligas.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Posso cancelar minha assinatura a qualquer momento? <i data-lucide="chevron-down"></i></div>
+                        <div class="faq-answer">Todos os nossos planos atuais são de Pagamento Único com acesso vitalício. Você não terá cobranças recorrentes.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Quais ligas e campeonatos estão disponíveis? <i data-lucide="chevron-down"></i></div>
+                        <div class="faq-answer">Cobrimos mais de 1.000 ligas ao redor do mundo, incluindo Brasileirão, Premier League, Champions e a Copa do Mundo 2026.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Como recebo as análises e alertas? <i data-lucide="chevron-down"></i></div>
+                        <div class="faq-answer">Pela nossa plataforma HUD exclusiva e também via alertas automáticos no seu Telegram vinculado.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Upsell Modal Premium -->
+    <div id="upsellModal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeUpsell()"><i data-lucide="x"></i></button>
+            
+            <div class="modal-header-premium">
+                <div class="crown-icon"><i data-lucide="crown"></i></div>
+                <div class="exclusive-badge">ACESSO EXCLUSIVO LIBERADO</div>
+            </div>
+
+            <h2 class="modal-title-main">PARE! Você foi escolhido</h2>
+            <p class="modal-sub">Você e <strong>1 das 7 pessoas</strong> selecionadas para esta oferta secreta</p>
+
+            <div class="offer-timer-box">
+                <div class="timer-top">
+                    <span class="timer-label"><i data-lucide="lock"></i> OFERTA EXPIRA EM:</span>
+                    <span class="timer-value" id="modal-timer">03:00</span>
+                </div>
+                <p class="timer-slots"><i data-lucide="users"></i> Restam apenas <strong>7 vagas</strong> neste preço</p>
+            </div>
+
+            <div class="modal-offer-box">
+                <div class="offer-header">
+                    <span>Plano Elite Completo - De R$ 127 por</span>
+                    <div class="offer-tag-so-hoje">SÓ HOJE</div>
+                </div>
+                <div class="offer-price-row">
+                    <span class="price-val">R$ 97,00</span>
+                    <span class="price-off">-24% OFF</span>
+                </div>
+                <p class="price-subtext">Pagamento único - Acesso vitalício</p>
+
+                <ul class="offer-features-list">
+                    <li><i data-lucide="check-circle"></i> Análises <strong>ILIMITADAS</strong> com IA</li>
+                    <li><i data-lucide="check-circle"></i> Cobertura <strong>MUNDIAL</strong> completa</li>
+                    <li><i data-lucide="check-circle"></i> Suporte <strong>VIP</strong> prioritário 24/7</li>
+                    <li><i data-lucide="check-circle"></i> Bônus: Grupo <strong>PREMIUM</strong> exclusivo</li>
+                </ul>
+            </div>
+
+            <div class="modal-quote">
+                "Você foi <strong>escolhido a dedo</strong> pelo nosso algoritmo. Membros Elite lucram em média <strong>3x mais</strong>. Essa chance não vai aparecer de novo."
+            </div>
+
+            <div class="modal-social-proof-mini">
+                <span>⭐ 4.9/5 avaliação</span>
+                <span class="divider">|</span>
+                <span>📈 94% taxa de acerto</span>
+            </div>
+            
+            <div class="modal-actions-premium">
+                <a href="https://zuckpay.com.br/checkout/ia-football-oferta-especial" class="btn-main-elite" id="btn-elite-upsell">
+                    <i data-lucide="crown"></i> QUERO SER ELITE POR R$97
+                </a>
+                <a href="https://www.zuckpay.com.br/checkout/ia-football-plano-pro" class="btn-skip-pro">
+                    Não, quero continuar apenas com o Plano Pro
+                </a>
+            </div>
+
+            <div class="modal-footer-trust">
+                <span><i data-lucide="shield-check"></i> Garantia 7 dias</span>
+                <span><i data-lucide="lock"></i> Pagamento seguro</span>
+                <p>Acesso instantâneo após o pagamento</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container center">
+            <div class="footer-logo">
+                <svg viewBox="0 0 500 120" xmlns="http://www.w3.org/2000/svg" style="height: 25px; width: auto;">
+                    <circle cx="50" cy="60" r="40" stroke="#00ff88" stroke-width="8" fill="none" />
+                    <text x="50" y="75" font-family="Outfit, sans-serif" font-weight="900" font-size="40" fill="#00ff88" text-anchor="middle">IA</text>
+                    <text x="110" y="75" font-family="Outfit, sans-serif" font-weight="900" font-size="45" fill="#00ff88">FOOTBALL</text>
+                </svg>
+            </div>
+            <div class="footer-links">
+                <a href="#">Termos de Uso</a>
+                <span>|</span>
+                <a href="#">Política de Privacidade</a>
+                <span>|</span>
+                <a href="#">Suporte</a>
+            </div>
+            <div class="footer-bottom-v2">
+                <p><span>IA FOOTBALL</span> © 2024-2025 – Inteligência aplicada ao futebol.</p>
+                <p class="warning-footer">Resultados passados não garantem lucros futuros. Opere com responsabilidade.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Audio Elements for Immersion -->
+    <audio id="audio-click" src="https://www.soundjay.com/buttons/button-16.mp3"></audio>
+    <audio id="audio-scan" src="https://www.fesliyanstudios.com/play-mp3/7008" loop></audio>
+
+    <script src="main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
